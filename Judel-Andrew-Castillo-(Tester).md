@@ -1,1 +1,0 @@
-[Judel Andrew Castillo (Tester)](https://trello.com/c/eveF217z/2-judel-andrew-castillo-tester)
